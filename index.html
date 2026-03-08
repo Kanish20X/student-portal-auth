@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main id="auth-section">
+        <div class="form-card">
+            <div class="logo">🎓 Student</div>
+            <h2>Join the Community</h2>
+            <p>Enter your details to access your student dashboard.</p>
+
+            <form id="registrationForm">
+                <div class="input-row">
+                    <div class="input-group">
+                        <label>Full Name</label>
+                        <input type="text" id="userName" placeholder="Student full Name" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Student ID</label>
+                        <input type="text" id="studentID" placeholder="MRDU-2026(year)" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>University Email</label>
+                    <input type="email" id="userEmail" placeholder="emailname@university.edu" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Major/Course</label>
+                    <select id="userMajor">
+                        <option value="Computer Science">Computer Science</option>
+                        <option value="Digital Arts">Digital Arts</option>
+                        <option value="Business Management">Business Management</option>
+                        <option value="Biotechnology">Biotechnology</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-primary">Create My Portal</button>
+            </form>
+        </div>
+    </main>
+
+    <div id="dashboard-section" class="hidden">
+        <aside class="sidebar">
+            <div class="logo">🎓 Student</div>
+            <nav>
+                <a href="#" class="active">🏠 Overview</a>
+                <a href="#">📚 My Courses</a>
+                <a href="#">📅 Schedule</a>
+                <a href="#" class="logout-btn">Logout</a>
+            </nav>
+        </aside>
+
+        <main class="dashboard-content">
+            <header>
+                <div class="welcome-text">
+                    <h1>Hi, <span id="display-name">Student</span>! 👋</h1>
+                    <p>It's great to see you. Here is what's happening today.</p>
+                </div>
+                <div class="user-badge" id="display-major">Major</div>
+            </header>
+
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <h3>12</h3>
+                    <p>Credits Enrolled</p>
+                </div>
+                <div class="stat-card">
+                    <h3>4</h3>
+                    <p>Active Courses</p>
+                </div>
+                <div class="stat-card">
+                    <h3>92%</h3>
+                    <p>Attendance</p>
+                </div>
+            </section>
+
+            <section class="bottom-grid">
+                <div class="recent-peers">
+                    <h3>Your Classmates</h3>
+                    <ul id="peer-list">
+                    </ul>
+                </div>
+
+                <div class="announcements">
+                    <h3>Notice Board</h3>
+                    <div class="announcement-item">
+                        <strong>Library Hours</strong>
+                        <p>Open until midnight for finals week.</p>
+                    </div>
+                    <div class="announcement-item">
+                        <strong>New Workshop</strong>
+                        <p>UI/UX Design basics starting this Friday.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
